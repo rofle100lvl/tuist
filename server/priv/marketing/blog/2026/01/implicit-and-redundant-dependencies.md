@@ -1,5 +1,5 @@
 ---
-title: Implicit and Redundant Dependencies in Xcode: How to Find and Remove Them
+title: "Implicit and Redundant Dependencies in Xcode: How to Find and Remove Them"
 description: How implicit and redundant dependencies break builds in Xcode projects, how to detect them, and how cleaning them up improves CI stability and build performance.
 author: Roman Gorbenko
 date: 2026-01-XX
